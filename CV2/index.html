@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hoàng Đăng • Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="nav">
+        <div class="brand">HOÀNG ĐĂNG</div>
+        <nav>
+          <a href="about.html">About me</a>
+          <a href="experience.html">Experience</a>
+          <a href="testimonials.html">Testimonials</a>
+          <a href="contacts.html">Contacts</a>
+        </nav>
+      </header>
+
+      <main class="grid">
+        <section class="card hero">
+          <h1>Hi, I’m Đăng — CS & Cyber Security student</h1>
+          <p>
+            Năm 3, Đại học Duy Tân (Đà Nẵng). Mình yêu thích bảo mật, backend
+            (Java) và xây những sản phẩm gọn gàng, hiệu quả.
+          </p>
+          <a class="btn" href="mailto:your.email@example.com">Email me</a>
+          <div class="meta">
+            <a
+              class="icon-btn"
+              href="https://github.com/your-github"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              class="icon-btn"
+              href="https://www.linkedin.com/in/your-linkedin"
+              target="_blank"
+              aria-label="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a
+              class="icon-btn"
+              href="https://twitter.com/your-handle"
+              target="_blank"
+              aria-label="X (Twitter)"
+            >
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </section>
+
+        <aside class="photo">
+          <img
+            src="https://www.meme-arsenal.com/memes/3363e7b9460fd32a35a5ab77b14c77db.jpg"
+            alt="Hoàng Đăng portrait"
+          />
+        </aside>
+      </main>
+
+      <section class="section">
+        <h2>What I do</h2>
+        <div class="list">
+          <div class="item">
+            <h3>Backend (Java) • APIs</h3>
+            <p>
+              Xây RESTful API nhỏ, authentication cơ bản, JDBC/MySQL, và cấu
+              trúc dự án sạch.
+            </p>
+            <div class="badges">
+              <span class="badge">Java</span
+              ><span class="badge">Spring (cơ bản)</span
+              ><span class="badge">MySQL</span>
+            </div>
+          </div>
+          <div class="item">
+            <h3>Security fundamentals</h3>
+            <p>
+              Hiểu các khái niệm mạng, proxy, log, hardening cơ bản; demo cấu
+              hình Squid Proxy; làm CTF mức nhập môn.
+            </p>
+            <div class="badges">
+              <span class="badge">Linux</span
+              ><span class="badge">Networking</span
+              ><span class="badge">CTF</span>
+            </div>
+          </div>
+          <div class="item">
+            <h3>Academic projects</h3>
+            <p>
+              Quản lý thư viện/TV bằng OOP Java, mini e-commerce (đơn hàng/hóa
+              đơn), và extension chặn tải file lớn.
+            </p>
+            <div class="badges">
+              <span class="badge">OOP</span><span class="badge">UML</span
+              ><span class="badge">Git</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        © <span id="y"></span> Hoàng Đăng — Đà Nẵng, Việt Nam
+      </footer>
+    </div>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

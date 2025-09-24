@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Experience • Hoàng Đăng</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="nav">
+        <div class="brand">HOÀNG ĐĂNG</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="testimonials.html">Testimonials</a>
+          <a href="contacts.html">Contacts</a>
+        </nav>
+      </header>
+
+      <section class="card">
+        <h1>Experience</h1>
+        <div class="list">
+          <div class="item">
+            <h3>
+              Teaching Assistant – Fundamentals of Computing (Java OOP) – DTU
+            </h3>
+            <div class="time">09/2024 – 12/2024</div>
+            <p>
+              Hỗ trợ bài lab, giải đáp OOP, hướng dẫn Git cơ bản & code style
+              cho sinh viên.
+            </p>
+            <div class="badges">
+              <span class="badge">Java</span><span class="badge">OOP</span
+              ><span class="badge">Git</span>
+            </div>
+          </div>
+
+          <div class="item">
+            <h3>Academic Security & Networking Practice</h3>
+            <div class="time">2023 – nay</div>
+            <p>
+              Thiết lập máy ảo, cấu hình Linux, proxy, kiểm thử nhỏ
+              (headers/cookies), ghi chép & hardening cơ bản.
+            </p>
+            <div class="badges">
+              <span class="badge">Linux</span><span class="badge">Proxy</span
+              ><span class="badge">Networking</span>
+            </div>
+          </div>
+
+          <div class="item">
+            <h3>Student Projects (Backend / Tools)</h3>
+            <div class="time">2023 – nay</div>
+            <p>
+              Mini REST API, JDBC + MySQL; Extension chặn tải lớn; quản lý thư
+              viện/e-commerce.
+            </p>
+            <div class="badges">
+              <span class="badge">Java</span><span class="badge">MySQL</span
+              ><span class="badge">HTTP</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">© <span id="y"></span> Hoàng Đăng</footer>
+    </div>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
